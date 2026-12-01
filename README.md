@@ -56,7 +56,7 @@ Clear bit 2 from the immediate operand (`0x44` → `0x40`), so the firmware is n
 | Replace | `8D144183C24041891424` |
 | Count | `1` |
 | MinKernel | `24.0.0` |
-| MaxKernel | `24.99.99` |
+| MaxKernel | `25.99.99` |
 | Base / Mask / ReplaceMask | *(empty)* |
 
 ```
